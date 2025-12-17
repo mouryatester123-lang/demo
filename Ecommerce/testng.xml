@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="2">
+<listeners>
+        <listener class-name="parallelexecution.TestListener" />
+    </listeners>
+  <test name="test0">
+    <classes>
+      <class name="parallelexecution.test1"/>
+      <class name="parallelexecution.orangehrm"/>
+      </classes>
+      </test>
+      
+</suite>
