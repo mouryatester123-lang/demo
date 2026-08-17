@@ -1,0 +1,16 @@
+<suite name="Suite">
+<listeners>
+ <listener class-name="retry.re_one"/>
+ </listeners>   
+    
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="dummy.test1"/>
+      <class name="dummy.failedtest"/>
+      <class name="dummy.Test4"/>
+      <class name="dummy.test3"/>
+      <class name="dummy.traintest"/>
+      <class name="dummy.test6"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

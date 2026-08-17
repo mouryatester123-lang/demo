@@ -3,19 +3,21 @@ package dummy;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+import retry.retry;
+
 public class Test4 {
 	 @Test
 	    public void testCase1() {
-	        Assert.assertTrue(true); // PASS
+	       System.out.println("trust");
 	    }
 
-	    @Test
+	    @Test(groups ={"smoke"} ,retryAnalyzer =retry.class)
 	    public void testCase2() {
-	        Assert.assertTrue(false); // FAIL
+	    	System.out.println("crack interview");// FAIL
 	    }
 
-	    @Test
+	    @Test(groups= {"smoke"})
 	    public void testCase3() {
-	        Assert.assertEquals("hello", "hello"); // PASS
+	    	System.out.println("defintly"); // PASS
 	    }
 }

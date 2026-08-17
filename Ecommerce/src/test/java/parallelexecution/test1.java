@@ -22,7 +22,7 @@ import org.testng.annotations.Test;
 
 import basesetup.BaseClass;
 @Listeners(TestListener.class)
-public class test1 extends BaseClass {
+public class test1 {
 	public WebDriver driver;
 	@BeforeTest
 public void setup() {
@@ -40,7 +40,7 @@ public void footerlinks() throws InterruptedException {
 	driver.navigate().back();
 	}
 
-@Test
+@Test()
 public void tabsbutton() throws IOException {
 	BaseClass.failedtakeScreenshot(driver,"testname");
 	driver.findElement(By.xpath("//input[@id=\"Wikipedia1_wikipedia-search-inp\"][@class=\"wikipedia-search-input\"]"))

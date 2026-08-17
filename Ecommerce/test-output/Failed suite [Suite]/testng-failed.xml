@@ -1,23 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Failed suite [Suite]]">
+  <listeners>
+    <listener class-name="parallelexecution.TestListener"/>
+  </listeners>
   <test thread-count="5" name="Test(failed)(failed)">
     <classes>
-      <class name="dummy.test2">
+      <class name="dummy.test6">
         <methods>
-          <include name="launch"/>
+          <include name="hobbies"/>
           <include name="setup"/>
+          <include name="login"/>
         </methods>
-      </class> <!-- dummy.test2 -->
+      </class> <!-- dummy.test6 -->
+      <class name="dummy.traintest">
+        <methods>
+          <include name="launchapplication"/>
+          <include name="createExpectedStationExcel"/>
+          <include name="selecttextdropdown"/>
+        </methods>
+      </class> <!-- dummy.traintest -->
       <class name="dummy.test3">
         <methods>
           <include name="launch"/>
           <include name="setup"/>
         </methods>
       </class> <!-- dummy.test3 -->
+      <class name="dummy.test1">
+        <methods>
+          <include name="setup"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- dummy.test1 -->
+      <class name="dummy.failedtest">
+        <methods>
+          <include name="test1"/>
+          <include name="test3"/>
+          <include name="test6"/>
+          <include name="test4"/>
+          <include name="test2"/>
+        </methods>
+      </class> <!-- dummy.failedtest -->
       <class name="dummy.Test4">
         <methods>
+          <include name="testCase3"/>
           <include name="testCase2"/>
+          <include name="testCase1"/>
         </methods>
       </class> <!-- dummy.Test4 -->
     </classes>

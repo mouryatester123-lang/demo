@@ -15,7 +15,7 @@ import main.retrivedata2;
 public class test1 {
 	public WebDriver driver;
 	//here provide dataprovider class name and method name are data provider name
-@Test(dataProvider="logindata",dataProviderClass =retrivedata2.class)
+@Test(dataProvider="log")     
 	public void setup(String Username,String password) {
 	driver=new ChromeDriver();
 	 driver.manage().window().maximize();
@@ -27,15 +27,15 @@ public class test1 {
 	driver.findElement(By.xpath("//button[@type=\"submit\"][text()=\" Login \"]"))
 	.click();
 	}
-/*@DataProvider()
-public Object[][] logindata(){
-	 return new Object[][] {
+@DataProvider(name="log",parallel=true)       
+public Object[][] logindata(){              
+	 return new Object[][] { 
          { "Admin", "admin123" },
          { "Admin", "admin123" },
          { "Admin", "admin12" }
          
      };
 
-}*/
+}
 }
 

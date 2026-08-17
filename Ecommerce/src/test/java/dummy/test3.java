@@ -17,10 +17,10 @@ public class test3 {
 	   driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
 	   
 	}
-	@Test
+	@Test(groups={"smoke"})
 	public void launch() {
-	driver.get("https://demo.automationtesting.in/Register.html");	
-	Assert.assertTrue(false);
+	driver.get("https://the-internet.herokuapp.com/dynamic_loading/1");	
+	
 	}
 
 	}

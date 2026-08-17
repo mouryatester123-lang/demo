@@ -29,7 +29,7 @@ public class dynmicdata6 {
     			  
     			  for(int c=0;c<cells;c++) {
     				 
-    				  String data = sc.nextLine();
+    			    String data = sc.nextLine();
     				  XSSFCell cell=row.createCell(c);
     				  cell.setCellValue(data);
     				  
